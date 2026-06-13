@@ -1,0 +1,16 @@
+.DS_Store
+._*
+__MACOSX/
+__pycache__/
+*.pyc
+.RData
+.Rhistory
+~$*
+.matplotlib_cache/
+
+# Large/raw data files should stay local.
+data/diabetes_binary_health_indicators_BRFSS2015.csv
+data/diabetes_binary_5050split_health_indicators_BRFSS2015.csv
+data/diabetes_012_health_indicators_BRFSS2015.csv
+
+# Generated outputs can be recreated.
